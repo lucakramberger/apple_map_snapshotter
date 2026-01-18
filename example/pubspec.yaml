@@ -1,0 +1,20 @@
+name: apple_map_snapshotter_example
+description: Example app demonstrating the apple_map_snapshotter package.
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  apple_map_snapshotter:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,25 @@
+name: apple_map_snapshotter
+description: Generate static Apple Maps snapshots on iOS using MapKit's MKMapSnapshotter. Perfect for displaying map previews without loading a full interactive map.
+version: 1.0.0
+homepage: https://github.com/lucakramberger/apple_map_snapshotter
+repository: https://github.com/lucakramberger/apple_map_snapshotter
+issue_tracker: https://github.com/lucakramberger/apple_map_snapshotter/issues
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  plugin:
+    platforms:
+      ios:
+        pluginClass: AppleMapSnapshotterPlugin
